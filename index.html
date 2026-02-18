@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Структурирование задач</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <h1>Менеджер задач</h1>
+        
+        <div class="add-task-container">
+            <input type="text" id="taskInput" placeholder="Введите новую задачу..." maxlength="100">
+            <input type="date" id="taskDate">
+            <button id="addTaskBtn">➕ Добавить</button>
+        </div>
+
+        <div class="tasks-menu">
+            <div class="task-column" id="planned-column">
+                <div class="column-header">
+                    <h2>📅 Запланированные</h2>
+                    <span class="task-count" id="planned-count">0</span>
+                </div>
+                <ul class="task-list" id="planned-list"></ul>
+            </div>
+
+            <div class="task-column" id="completed-column">
+                <div class="column-header">
+                    <h2>✅ Сделанные</h2>
+                    <span class="task-count" id="completed-count">0</span>
+                </div>
+                <ul class="task-list" id="completed-list"></ul>
+            </div>
+
+            <div class="task-column" id="overdue-column">
+                <div class="column-header">
+                    <h2>⏰ Несделанные</h2>
+                    <span class="task-count" id="overdue-count">0</span>
+                </div>
+                <ul class="task-list" id="overdue-list"></ul>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="clearAllBtn" class="danger-btn">🗑️ Очистить все</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
